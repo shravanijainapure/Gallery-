@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PixelVault</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>PixelVault</h1>
+  <p class="tagline">Capture • Organize • Experience</p>
+</header>
+
+<!-- 🎬 Hero Slideshow -->
+<div class="hero">
+  <img id="hero-img">
+</div>
+
+<div class="top-bar">
+  <input type="text" id="search" placeholder="🔍 Search images..." onkeyup="searchImages()">
+
+  <div class="filters">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+    <button onclick="filterImages('animals')">Animals</button>
+    <button onclick="showFavorites()">❤️</button>
+  </div>
+</div>
+
+<div class="admin">
+  <h3>Upload Image</h3>
+  <input type="file" id="upload">
+  <select id="category">
+    <option value="nature">Nature</option>
+    <option value="city">City</option>
+    <option value="animals">Animals</option>
+  </select>
+  <button onclick="uploadImage()">Upload</button>
+</div>
+
+<div class="gallery" id="gallery"></div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <span class="close" onclick="closeLightbox()">×</span>
+  <img id="lightbox-img">
+  <div class="controls">
+    <button onclick="prevImage()">⟨</button>
+    <button onclick="toggleSlideshow()">▶</button>
+    <button onclick="nextImage()">⟩</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
